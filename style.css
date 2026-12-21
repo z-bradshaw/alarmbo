@@ -28,6 +28,9 @@ main {
 }
 header { margin-bottom: 32px; }
 .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
   font-weight: 800;
   font-size: 15px;
   letter-spacing: 0.04em;
@@ -35,12 +38,24 @@ header { margin-bottom: 32px; }
   color: var(--accent);
   text-decoration: none;
 }
-h1 { font-size: 34px; line-height: 1.15; margin: 8px 0 4px; }
+.app-icon { display: block; border-radius: 22.5%; }
+h1 { font-size: 34px; line-height: 1.15; margin: 16px 0 4px; }
 h2 { font-size: 20px; margin: 36px 0 8px; }
 p, li { margin: 0 0 12px; }
 ul { padding-left: 22px; }
 .meta { color: var(--muted); font-size: 15px; }
 a { color: var(--accent); }
+.button {
+  display: inline-block;
+  padding: 12px 20px;
+  border-radius: 12px;
+  background: var(--accent);
+  color: var(--bg);
+  /* 19px bold counts as large text, so the light-mode 3.6:1 contrast passes WCAG AA. */
+  font-size: 19px;
+  font-weight: 700;
+  text-decoration: none;
+}
 footer {
   margin-top: 48px;
   padding-top: 20px;
